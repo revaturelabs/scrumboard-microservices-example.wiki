@@ -1,7 +1,5 @@
-# JABR-Project-3-Services
-
-
-# JAB’R Project 3 Instructions Revature Repo Angular 
+# JAB’R Project 3 Services Instructions Revature Repo Angular 
+***
 * GitHub Repo: 
 * Microservices GitHub Repo: https://github.com/revaturelabs/scrumboard-microservices-example.git 
 * Config yml files Repo:
